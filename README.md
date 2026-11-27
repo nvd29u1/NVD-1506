@@ -17,7 +17,7 @@
 - Phiên bản: 3.2.6 (build 28)
 - Bundle ID: `com.NVD.1506`
 - App Group: `group.com.NVD.1506`
-- iOS tối thiểu: 16.0
+- iOS hỗ trợ: 27.0 – 27.3 beta 1 (đã kiểm chứng)
 - Giấy phép: GPL-3.0 (xem `LICENSE`)
 
 ### Cài đặt
@@ -46,7 +46,7 @@ Ký file IPA bằng chứng chỉ cá nhân của bạn rồi cài qua một tro
 - Version: 3.2.6 (build 28)
 - Bundle ID: `com.NVD.1506`
 - App Group: `group.com.NVD.1506`
-- Minimum iOS: 16.0
+- Supported iOS: 27.0 – 27.3 beta 1 (verified)
 - License: GPL-3.0 (see `LICENSE`)
 
 ### Installation
