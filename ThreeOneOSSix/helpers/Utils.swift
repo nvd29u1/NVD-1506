@@ -29,7 +29,7 @@ func log(_ msg: String) {
     }
 }
 
-/// Build stamp for every log line ("[NVD 1506/3.2.6-29] ..."), so a device log
+/// Build stamp for every log line ("[NVD 1506/2.0-32] ..."), so a device log
 /// alone identifies which binary produced it (issue #3: testers reported
 /// logs from builds that no longer matched any released artifact).
 var buildStamp: String = {

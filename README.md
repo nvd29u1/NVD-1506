@@ -14,7 +14,7 @@
 
 **NVD 1506** là bản 3106 (v3.2.6) cá nhân hoá: giao diện hoàn toàn tiếng Việt, giữ nguyên mọi tính năng gốc của 3106, cộng thêm đổi hình thẻ Visa trong Wallet, tab Dọn dẹp nâng cấp (quét cache từng app, chọn/bỏ chọn, thêm thư mục/file tuỳ chỉnh) và theme passcode `.passthm` (áp theme + tạo theme từ ảnh).
 
-- Phiên bản: 3.2.6 (build 28)
+- Phiên bản: 2.0 (build 32)
 - Bundle ID: `com.NVD.1506`
 - App Group: `group.com.NVD.1506`
 - iOS hỗ trợ: 27.0 – 27.3 beta 1 (đã kiểm chứng)
@@ -43,7 +43,7 @@ Ký file IPA bằng chứng chỉ cá nhân của bạn rồi cài qua một tro
 
 **NVD 1506** is a personalized build of 3106 (v3.2.6): fully Vietnamese UI, all original 3106 features kept, plus Visa card skins in Wallet, an upgraded Cache Cleaner tab (per-app cache scan, select/deselect, custom folders/files) and `.passthm` passcode themes (apply + create from a photo).
 
-- Version: 3.2.6 (build 28)
+- Version: 2.0 (build 32)
 - Bundle ID: `com.NVD.1506`
 - App Group: `group.com.NVD.1506`
 - Supported iOS: 27.0 – 27.3 beta 1 (verified)

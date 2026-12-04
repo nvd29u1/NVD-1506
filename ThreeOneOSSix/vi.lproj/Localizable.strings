@@ -621,6 +621,7 @@
 "repository.compatibility_footer" = "Không thể cài gói thiếu thông tin tương thích hoặc chưa xác minh.";
 "repository.install_package" = "Cài đặt";
 "repository.download_package" = "Tải xuống";
+"repository.get_package" = "Lấy gói";
 "repository.downloading_elapsed" = "Đang tải · %@";
 "repository.update_package" = "Cập nhật";
 "repository.install_footer" = "NVD 1506 kiểm tra HTTPS, SHA-256, nội dung gói và phiên bản iOS trước khi nhập.";
