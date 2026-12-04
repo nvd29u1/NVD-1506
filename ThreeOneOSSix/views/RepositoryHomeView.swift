@@ -248,8 +248,21 @@ struct RepositoryNewView: View {
     let onOpenSettings: () -> Void
     let onOpenLogs: () -> Void
 
+    /// True when pushed from the feature hub, which already owns a
+    /// NavigationStack. In that case the view shares the outer stack;
+    /// as a standalone tab it gets its own. A nested NavigationStack
+    /// can crash on iOS 27.
+    let embeddedInNavigationStack: Bool = false
+
     var body: some View {
-        NavigationStack {
+        if embeddedInNavigationStack {
+            content
+        } else {
+            NavigationStack { content }
+        }
+    }
+
+    private var content: some View {
             List {
                 if packages.isEmpty {
                     Section {
@@ -296,7 +309,6 @@ struct RepositoryNewView: View {
                 rebuildPackages()
                 openSimulatedPackageDetailIfNeeded()
             }
-        }
     }
 
     @ViewBuilder

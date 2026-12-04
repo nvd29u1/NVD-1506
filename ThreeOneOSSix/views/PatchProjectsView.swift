@@ -37,6 +37,12 @@ struct PatchProjectsView: View {
     let onOpenSettings: () -> Void
     let onOpenLogs: () -> Void
 
+    /// True when pushed from the feature hub, which already owns a
+    /// NavigationStack. In that case the view shares the outer stack;
+    /// as a standalone tab it gets its own. A nested NavigationStack
+    /// can crash on iOS 27.
+    let embeddedInNavigationStack: Bool
+
     private var filteredItems: [PatchLibraryItem] {
         let query = searchText.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !query.isEmpty else { return store.items }
@@ -80,9 +86,11 @@ struct PatchProjectsView: View {
     }
 
     init(
+        embeddedInNavigationStack: Bool = false,
         onOpenSettings: @escaping () -> Void = {},
         onOpenLogs: @escaping () -> Void = {}
     ) {
+        self.embeddedInNavigationStack = embeddedInNavigationStack
         self.onOpenSettings = onOpenSettings
         self.onOpenLogs = onOpenLogs
 #if targetEnvironment(simulator)
@@ -93,7 +101,14 @@ struct PatchProjectsView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        if embeddedInNavigationStack {
+            content
+        } else {
+            NavigationStack { content }
+        }
+    }
+
+    private var content: some View {
             VStack(spacing: 0) {
                 AppSearchField(
                     text: $searchText,
@@ -299,7 +314,6 @@ struct PatchProjectsView: View {
             .onChange(of: draftCoordinator.importRequest?.id) { _ in
                 consumeExternalImport()
             }
-        }
     }
 
     private func consumeExternalImport() {

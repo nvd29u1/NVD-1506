@@ -129,6 +129,7 @@ struct FeatureHubView: View {
                 Section {
                     NavigationLink {
                         PatchProjectsView(
+                            embeddedInNavigationStack: true,
                             onOpenSettings: onOpenSettings,
                             onOpenLogs: onOpenLogs
                         )
@@ -142,6 +143,7 @@ struct FeatureHubView: View {
 
                     NavigationLink {
                         RepositoryNewView(
+                            embeddedInNavigationStack: true,
                             onOpenSettings: onOpenSettings,
                             onOpenLogs: onOpenLogs
                         )
@@ -155,6 +157,7 @@ struct FeatureHubView: View {
 
                     NavigationLink {
                         RepositorySourcesView(
+                            embeddedInNavigationStack: true,
                             onOpenSettings: onOpenSettings,
                             onOpenLogs: onOpenLogs
                         )
