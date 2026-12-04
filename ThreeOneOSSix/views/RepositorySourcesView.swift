@@ -15,7 +15,17 @@ struct RepositorySourcesView: View {
     /// NavigationStack. In that case the view shares the outer stack;
     /// as a standalone tab it gets its own. A nested NavigationStack
     /// can crash on iOS 27.
-    let embeddedInNavigationStack: Bool = false
+    let embeddedInNavigationStack: Bool
+
+    init(
+        embeddedInNavigationStack: Bool = false,
+        onOpenSettings: @escaping () -> Void,
+        onOpenLogs: @escaping () -> Void
+    ) {
+        self.embeddedInNavigationStack = embeddedInNavigationStack
+        self.onOpenSettings = onOpenSettings
+        self.onOpenLogs = onOpenLogs
+    }
 
     var body: some View {
         if embeddedInNavigationStack {
