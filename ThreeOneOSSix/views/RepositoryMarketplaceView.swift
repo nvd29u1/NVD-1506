@@ -700,7 +700,12 @@ struct RepositoryPackageDetailView: View {
 
     private var installButton: some View {
         Button {
-            repositoryStore.install(record, using: patchStore)
+            // Already-downloaded IPA: re-open the share sheet for the
+            // file on disk instead of downloading again. Falls back to
+            // a fresh download when the file was deleted.
+            if !repositoryStore.shareReceivedIPA(record) {
+                repositoryStore.install(record, using: patchStore)
+            }
         } label: {
             Group {
                 if repositoryStore.isDownloading(record) {
@@ -708,6 +713,12 @@ struct RepositoryPackageDetailView: View {
                 } else if patchStore.isBusy {
                     ProgressView()
                         .controlSize(.small)
+                } else if record.package.kind == .ipa, repositoryStore.isReceived(record) {
+                    Label(
+                        language.text("repository.received_package"),
+                        systemImage: "checkmark"
+                    )
+                    .font(.subheadline.weight(.semibold))
                 } else {
                     Text(language.text(
                         installButtonTitleKey

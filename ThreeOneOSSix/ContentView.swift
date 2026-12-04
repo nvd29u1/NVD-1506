@@ -89,6 +89,28 @@ struct ContentView: View {
         }
         .patchStorePresentation(patchStore)
         .repositoryStorePresentation(repositoryStore, patchStore: patchStore)
+        .onReceive(NotificationCenter.default.publisher(for: .repositoryShareIPA)) { notification in
+            // AltStore-source downloads land as .ipa files; the app has
+            // no sideload path, so hand the file to the share sheet for
+            // the user's own signing tool. Observed at the root so the
+            // sheet opens from every entry point (home tab, embedded
+            // marketplace, search), not just the home tab.
+            guard let url = notification.object as? URL else { return }
+            let activity = UIActivityViewController(
+                activityItems: [url],
+                applicationActivities: nil
+            )
+            // iPad requires a popover source or presentation crashes.
+            if let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
+               let root = scene.keyWindow?.rootViewController {
+                activity.popoverPresentationController?.sourceView = root.view
+                activity.popoverPresentationController?.sourceRect = CGRect(
+                    x: root.view.bounds.midX, y: root.view.bounds.maxY - 8,
+                    width: 1, height: 1
+                )
+                root.present(activity, animated: true)
+            }
+        }
     }
 
     private var compactLayout: some View {

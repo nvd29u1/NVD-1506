@@ -335,6 +335,31 @@ final class PackageRepositoryStore: ObservableObject {
         }
     }
 
+    /// True when this IPA was already downloaded: the file still exists
+    /// at the destination `downloadIPA` writes to. Only kind `.ipa`
+    /// has a received state; other kinds always return false.
+    func isReceived(_ record: RepositoryPackageRecord) -> Bool {
+        guard record.package.kind == .ipa else { return false }
+        return FileManager.default.fileExists(
+            atPath: PackageRepositoryNetworkClient
+                .localIPAURL(for: record.package).path
+        )
+    }
+
+    /// Re-present the share sheet for an already-downloaded IPA instead
+    /// of downloading it again. Returns false when the file is gone (or
+    /// the package is not an IPA), so the caller can fall back to `install`.
+    @discardableResult
+    func shareReceivedIPA(_ record: RepositoryPackageRecord) -> Bool {
+        guard record.package.kind == .ipa else { return false }
+        let url = PackageRepositoryNetworkClient.localIPAURL(for: record.package)
+        guard FileManager.default.fileExists(atPath: url.path) else {
+            return false
+        }
+        NotificationCenter.default.post(name: .repositoryShareIPA, object: url)
+        return true
+    }
+
     private func persist() {
         guard let data = try? JSONEncoder().encode(sources) else { return }
         defaults.set(data, forKey: Self.storageKey)
@@ -501,18 +526,29 @@ enum PackageRepositoryNetworkClient {
         return try Data(contentsOf: fileURL, options: .mappedIfSafe)
     }
 
+    /// Destination of a downloaded IPA, matching `downloadIPA` exactly
+    /// (identifier with "/" sanitized + version as the file name).
+    /// Single source of truth: `downloadIPA` and the received-state
+    /// check in `PackageRepositoryStore` both use this path.
+    static func localIPAURL(for package: RepositoryPackage) -> URL {
+        let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+        let dir = docs.appendingPathComponent("NVD 1506/IPAs", isDirectory: true)
+        let safeName = package.identifier
+            .replacingOccurrences(of: "/", with: "_")
+        return dir
+            .appendingPathComponent("\(safeName)-\(package.version).ipa")
+    }
+
     /// Download an upstream IPA into Documents/3106/IPAs, overwriting a
     /// previous release of the same app (bundle identifier is the name key).
     /// 512 MB cap: upstream releases are single-digit MB to a few hundred;
     /// anything larger is almost certainly a wrong link.
     static func downloadIPA(_ package: RepositoryPackage) async throws -> URL {
-        let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
-        let dir = docs.appendingPathComponent("NVD 1506/IPAs", isDirectory: true)
-        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
-        let safeName = package.identifier
-            .replacingOccurrences(of: "/", with: "_")
-        let destination = dir
-            .appendingPathComponent("\(safeName)-\(package.version).ipa")
+        let destination = localIPAURL(for: package)
+        try FileManager.default.createDirectory(
+            at: destination.deletingLastPathComponent(),
+            withIntermediateDirectories: true
+        )
         if FileManager.default.fileExists(atPath: destination.path) {
             try FileManager.default.removeItem(at: destination)
         }
