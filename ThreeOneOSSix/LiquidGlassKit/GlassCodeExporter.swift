@@ -34,12 +34,23 @@ public struct GlassCodeExporter: Sendable {
         if let name = Self.namedColors.first(where: { $0.color == color })?.name {
             return "." + name
         }
-        let resolved = color.resolve(in: EnvironmentValues())
-        let components = [("red", resolved.red), ("green", resolved.green), ("blue", resolved.blue)]
+        // NVD 1506 patch vs upstream: `Color.resolve(in:)` and the
+        // `Resolved.red/green/blue` components are iOS 17+ only, and this
+        // app targets iOS 16.0. Read the components through UIColor instead
+        // (iOS 14+), which resolves the same color in the same environment.
+        let uiColor = UIColor(color)
+        var red: CGFloat = 0, green: CGFloat = 0, blue: CGFloat = 0, alpha: CGFloat = 0
+        if !uiColor.getRed(&red, green: &green, blue: &blue, alpha: &alpha) {
+            var white: CGFloat = 0
+            if uiColor.getWhite(&white, alpha: &alpha) {
+                red = white; green = white; blue = white
+            }
+        }
+        let components = [("red", red), ("green", green), ("blue", blue)]
             .map { "\($0.0): \(Self.number(Double($0.1)))" }
             .joined(separator: ", ")
         let base = "Color(\(components))"
-        return resolved.opacity < 1 ? "\(base).opacity(\(Self.number(Double(resolved.opacity))))" : base
+        return alpha < 1 ? "\(base).opacity(\(Self.number(Double(alpha))))" : base
     }
 
     /// A Swift expression for `material`, such as `.frosted` or `.tinted(.blue)`.

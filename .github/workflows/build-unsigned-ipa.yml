@@ -12,7 +12,12 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-15
+    # macos-26 (Xcode 26.6, iOS 26 SDK) since build 29: the vendored
+    # LiquidGlassKit uses iOS 26 symbols (Glass, GlassEffectContainer,
+    # glassEffect) that do not exist in the Xcode 16.4 / iOS 18.5 SDK on
+    # macos-15. Deployment target stays iOS 16.0; the iOS 26 calls are
+    # all behind #available(iOS 26) checks.
+    runs-on: macos-26
     steps:
       - uses: actions/checkout@v4
 

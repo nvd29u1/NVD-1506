@@ -65,7 +65,9 @@ struct GlassSurfaceModifier: ViewModifier {
         content
             .background {
                 if reduceTransparency {
-                    outline.fill(.background.secondary)
+                    // NVD 1506 patch vs upstream: `.background.secondary`
+                    // is iOS 17+ only; the app targets iOS 16.0.
+                    outline.fill(Color(uiColor: .secondarySystemBackground))
                 } else {
                     outline
                         .fill(material.fallbackMaterial)
