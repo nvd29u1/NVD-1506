@@ -210,12 +210,12 @@ struct SettingsView: View {
                 }
 
                 Section(language.text("settings.github")) {
-                    if let destination = URL(string: "https://github.com/nvd29u1/3106.git") {
+                    if let destination = URL(string: "https://github.com/nvd29u1/NVD-1506") {
                         Link(destination: destination) {
                             HStack(spacing: 12) {
                                 Label("GitHub", systemImage: "link")
                                 Spacer()
-                                Text("nvd29u1/3106")
+                                Text("nvd29u1/NVD-1506")
                                     .font(.caption)
                                     .foregroundStyle(.secondary)
                             }

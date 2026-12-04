@@ -7,10 +7,10 @@ enum AppUpdateChecker {
     /// unauthenticated API (60 req/h per IP); 30 minutes matches the typical
     /// session-cadence a user needs to learn about a fresh release.
     static let foregroundThrottleInterval: TimeInterval = 30 * 60
-    // Points at the NVD 1506 fork (nvd29u1/3106); a missing repository simply
+    // Points at the NVD 1506 repo (nvd29u1/NVD-1506); a missing repository simply
     // disables update prompts until the final distribution address is provided.
-    static let apiURL = URL(string: "https://api.github.com/repos/nvd29u1/3106/releases/latest")!
-    static let fallbackURL = URL(string: "https://github.com/nvd29u1/3106/releases/latest")!
+    static let apiURL = URL(string: "https://api.github.com/repos/nvd29u1/NVD-1506/releases/latest")!
+    static let fallbackURL = URL(string: "https://github.com/nvd29u1/NVD-1506/releases/latest")!
 
     struct Offer: Identifiable {
         let id = UUID()

@@ -159,8 +159,10 @@ struct ScanRunningBanner: View {
             }
             .padding(.horizontal, 14)
             .padding(.vertical, 9)
-            .background(.regularMaterial, in: Capsule())
-            .overlay(Capsule().strokeBorder(Color(uiColor: .separator).opacity(0.3)))
+            // Kính: glassEffect gốc trên iOS 26+, mờ nền + viền sáng dưới 26.
+            // Viền sáng ôm đúng hình viên thuốc (capsule), không phải hình vuông.
+            .glassSurface(.frosted, in: .capsule)
+            .nvdBorderBeam(shape: .capsule)
         }
         .buttonStyle(.plain)
         .padding(.bottom, 12)

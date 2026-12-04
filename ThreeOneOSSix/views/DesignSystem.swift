@@ -83,6 +83,8 @@ struct AppSearchField: View {
                         .font(.system(size: 14, weight: .medium))
                         .foregroundStyle(.tertiary)
                 }
+                // Nút tròn: viền sáng phải theo hình tròn, không phải hình vuông.
+                .nvdBorderBeam(shape: .circle, style: .small)
                 .buttonStyle(.plain)
                 .accessibilityLabel(clearLabel)
             }

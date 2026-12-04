@@ -125,10 +125,9 @@ struct OnboardingView: View {
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.horizontal, 14)
                 .padding(.vertical, 10)
-                .background(
-                    Color(uiColor: .secondarySystemBackground),
-                    in: RoundedRectangle(cornerRadius: 8, style: .continuous)
-                )
+                // Kính + viền sáng ôm đúng bo góc 8 thật của thẻ.
+                .glassSurface(.frosted, in: .roundedRectangle(cornerRadius: 8))
+                .nvdBorderBeam(shape: .rounded(8))
 
             VStack(alignment: .leading, spacing: 10) {
                 versionRow(icon: "checkmark.circle.fill", title: language.text("onboarding.current_version"), value: OnboardingStore.currentVersion, color: .green)

@@ -180,6 +180,33 @@
 		3106PC020000000000000003 /* PasscodeThemesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106PC010000000000000003; };
 		3106PD020000000000000001 /* PasscodeImageEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106PD010000000000000001; };
 		3106PD020000000000000002 /* PasscodeThemePackager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106PD010000000000000002; };
+		3106B2900000000000000003 /* BorderBeam.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000002; };
+		3106B2900000000000000005 /* BorderBeamModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000004; };
+		3106B2900000000000000007 /* BeamConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000006; };
+		3106B2900000000000000009 /* BorderBeam.metal in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000008; };
+		3106B290000000000000000C /* SiriMetalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000000B; };
+		3106B290000000000000000E /* SiriShaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000000D; };
+		3106B2900000000000000010 /* SiriHeaderBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000000F; };
+		3106B2900000000000000013 /* GlassButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000012; };
+		3106B2900000000000000015 /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000014; };
+		3106B2900000000000000017 /* GlassNavigationBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000016; };
+		3106B2900000000000000019 /* GlassSearchBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000018; };
+		3106B290000000000000001B /* GlassSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000001A; };
+		3106B290000000000000001D /* GlassSlider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000001C; };
+		3106B290000000000000001F /* GlassTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000001E; };
+		3106B2900000000000000021 /* GlassTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000020; };
+		3106B2900000000000000023 /* GlassToggle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000022; };
+		3106B2900000000000000025 /* SelectionFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000024; };
+		3106B2900000000000000027 /* GlassCodeExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000026; };
+		3106B2900000000000000029 /* GlassMaterial.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000028; };
+		3106B290000000000000002B /* GlassPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000002A; };
+		3106B290000000000000002D /* GlassRenderingMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000002C; };
+		3106B290000000000000002F /* GlassShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000002E; };
+		3106B2900000000000000031 /* GlassTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000030; };
+		3106B2900000000000000033 /* GlassGradient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000032; };
+		3106B2900000000000000035 /* GlassGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000034; };
+		3106B2900000000000000037 /* GlassHighlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000036; };
+		3106B2900000000000000039 /* GlassSurfaceModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000038; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -375,6 +402,34 @@
 		3106PC010000000000000003 /* PasscodeThemesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasscodeThemesView.swift; sourceTree = "<group>"; };
 		3106PD010000000000000001 /* PasscodeImageEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasscodeImageEngine.swift; sourceTree = "<group>"; };
 		3106PD010000000000000002 /* PasscodeThemePackager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasscodeThemePackager.swift; sourceTree = "<group>"; };
+		3106B2900000000000000002 /* BorderBeam.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BorderBeam.swift; sourceTree = "<group>"; };
+		3106B2900000000000000004 /* BorderBeamModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BorderBeamModifier.swift; sourceTree = "<group>"; };
+		3106B2900000000000000006 /* BeamConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeamConfiguration.swift; sourceTree = "<group>"; };
+		3106B2900000000000000008 /* BorderBeam.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = BorderBeam.metal; sourceTree = "<group>"; };
+		3106B290000000000000000B /* SiriMetalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriMetalView.swift; sourceTree = "<group>"; };
+		3106B290000000000000000D /* SiriShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = SiriShaders.metal; sourceTree = "<group>"; };
+		3106B290000000000000000F /* SiriHeaderBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriHeaderBanner.swift; sourceTree = "<group>"; };
+		3106B2900000000000000012 /* GlassButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassButton.swift; sourceTree = "<group>"; };
+		3106B2900000000000000014 /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
+		3106B2900000000000000016 /* GlassNavigationBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassNavigationBar.swift; sourceTree = "<group>"; };
+		3106B2900000000000000018 /* GlassSearchBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassSearchBar.swift; sourceTree = "<group>"; };
+		3106B290000000000000001A /* GlassSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassSheet.swift; sourceTree = "<group>"; };
+		3106B290000000000000001C /* GlassSlider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassSlider.swift; sourceTree = "<group>"; };
+		3106B290000000000000001E /* GlassTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassTabBar.swift; sourceTree = "<group>"; };
+		3106B2900000000000000020 /* GlassTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassTextField.swift; sourceTree = "<group>"; };
+		3106B2900000000000000022 /* GlassToggle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassToggle.swift; sourceTree = "<group>"; };
+		3106B2900000000000000024 /* SelectionFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionFeedback.swift; sourceTree = "<group>"; };
+		3106B2900000000000000026 /* GlassCodeExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCodeExporter.swift; sourceTree = "<group>"; };
+		3106B2900000000000000028 /* GlassMaterial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassMaterial.swift; sourceTree = "<group>"; };
+		3106B290000000000000002A /* GlassPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassPreset.swift; sourceTree = "<group>"; };
+		3106B290000000000000002C /* GlassRenderingMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassRenderingMode.swift; sourceTree = "<group>"; };
+		3106B290000000000000002E /* GlassShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassShape.swift; sourceTree = "<group>"; };
+		3106B2900000000000000030 /* GlassTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassTheme.swift; sourceTree = "<group>"; };
+		3106B2900000000000000032 /* GlassGradient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassGradient.swift; sourceTree = "<group>"; };
+		3106B2900000000000000034 /* GlassGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassGroup.swift; sourceTree = "<group>"; };
+		3106B2900000000000000036 /* GlassHighlight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassHighlight.swift; sourceTree = "<group>"; };
+		3106B2900000000000000038 /* GlassSurfaceModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassSurfaceModifier.swift; sourceTree = "<group>"; };
+		3106B290000000000000003A /* LICENSE-LiquidGlassKit-MIT.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE-LiquidGlassKit-MIT.txt; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -414,6 +469,9 @@
 				3106W032 /* ThreeOneOSSix.entitlements */,
 				3105A120 /* Localizable.strings */,
 				3105A031 /* Assets.xcassets */,
+				3106B2900000000000000001 /* BorderBeam */,
+				3106B290000000000000000A /* SiriEffect */,
+				3106B2900000000000000011 /* LiquidGlassKit */,
 			);
 			path = ThreeOneOSSix;
 			sourceTree = "<group>";
@@ -651,6 +709,55 @@
 			path = passcode;
 			sourceTree = "<group>";
 		};
+		3106B2900000000000000001 /* BorderBeam */ = {
+			isa = PBXGroup;
+			children = (
+				3106B2900000000000000002 /* BorderBeam.swift */,
+				3106B2900000000000000004 /* BorderBeamModifier.swift */,
+				3106B2900000000000000006 /* BeamConfiguration.swift */,
+				3106B2900000000000000008 /* BorderBeam.metal */,
+			);
+			path = BorderBeam;
+			sourceTree = "<group>";
+		};
+		3106B290000000000000000A /* SiriEffect */ = {
+			isa = PBXGroup;
+			children = (
+				3106B290000000000000000B /* SiriMetalView.swift */,
+				3106B290000000000000000D /* SiriShaders.metal */,
+				3106B290000000000000000F /* SiriHeaderBanner.swift */,
+			);
+			path = SiriEffect;
+			sourceTree = "<group>";
+		};
+		3106B2900000000000000011 /* LiquidGlassKit */ = {
+			isa = PBXGroup;
+			children = (
+				3106B2900000000000000012 /* GlassButton.swift */,
+				3106B2900000000000000014 /* GlassCard.swift */,
+				3106B2900000000000000016 /* GlassNavigationBar.swift */,
+				3106B2900000000000000018 /* GlassSearchBar.swift */,
+				3106B290000000000000001A /* GlassSheet.swift */,
+				3106B290000000000000001C /* GlassSlider.swift */,
+				3106B290000000000000001E /* GlassTabBar.swift */,
+				3106B2900000000000000020 /* GlassTextField.swift */,
+				3106B2900000000000000022 /* GlassToggle.swift */,
+				3106B2900000000000000024 /* SelectionFeedback.swift */,
+				3106B2900000000000000026 /* GlassCodeExporter.swift */,
+				3106B2900000000000000028 /* GlassMaterial.swift */,
+				3106B290000000000000002A /* GlassPreset.swift */,
+				3106B290000000000000002C /* GlassRenderingMode.swift */,
+				3106B290000000000000002E /* GlassShape.swift */,
+				3106B2900000000000000030 /* GlassTheme.swift */,
+				3106B2900000000000000032 /* GlassGradient.swift */,
+				3106B2900000000000000034 /* GlassGroup.swift */,
+				3106B2900000000000000036 /* GlassHighlight.swift */,
+				3106B2900000000000000038 /* GlassSurfaceModifier.swift */,
+				3106B290000000000000003A /* LICENSE-LiquidGlassKit-MIT.txt */,
+			);
+			path = LiquidGlassKit;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -716,6 +823,33 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3106B2900000000000000003,
+				3106B2900000000000000005,
+				3106B2900000000000000007,
+				3106B2900000000000000009,
+				3106B290000000000000000C,
+				3106B290000000000000000E,
+				3106B2900000000000000010,
+				3106B2900000000000000013,
+				3106B2900000000000000015,
+				3106B2900000000000000017,
+				3106B2900000000000000019,
+				3106B290000000000000001B,
+				3106B290000000000000001D,
+				3106B290000000000000001F,
+				3106B2900000000000000021,
+				3106B2900000000000000023,
+				3106B2900000000000000025,
+				3106B2900000000000000027,
+				3106B2900000000000000029,
+				3106B290000000000000002B,
+				3106B290000000000000002D,
+				3106B290000000000000002F,
+				3106B2900000000000000031,
+				3106B2900000000000000033,
+				3106B2900000000000000035,
+				3106B2900000000000000037,
+				3106B2900000000000000039,
 				3105A200, 3105A201, 3105A203, 3105A204,
 				3105A205, 3105A206, 3105A207, 3105A209,
 				3106W200,
@@ -899,7 +1033,7 @@
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CODE_SIGN_ENTITLEMENTS = "ThreeOneOSSix/ThreeOneOSSix.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 28;
+				CURRENT_PROJECT_VERSION = 29;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
 				FRAMEWORK_SEARCH_PATHS = (
@@ -939,7 +1073,7 @@
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CODE_SIGN_ENTITLEMENTS = "ThreeOneOSSix/ThreeOneOSSix.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 28;
+				CURRENT_PROJECT_VERSION = 29;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
 				FRAMEWORK_SEARCH_PATHS = (

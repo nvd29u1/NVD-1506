@@ -785,6 +785,8 @@
 "home.app_group" = "App Group";
 "home.app_group_missing" = "Thiếu (worse_query yêu cầu)";
 "home.app_group_warning" = "Hãy ký lại bằng App ID rõ ràng có App Groups; profile wildcard không dùng được.";
+"home.siri.mode_wave" = "Sóng";
+"home.siri.mode_dots" = "Chấm lỏng";
 "home.section.apps" = "Ứng dụng và bản vá";
 "home.section.data" = "Dữ liệu và công cụ";
 "home.section.about" = "Giới thiệu";
@@ -1203,6 +1205,9 @@
 "ack.erosion_cn" = "Bản加固 tiếng Trung của Erosion: quy tắc chống rebound, đúng kiểu dữ liệu và phát hiện baseline nhà máy (GPL-3.0).";
 "ack.wqmanager" = "Tham chiếu thiết kế chính sách an toàn dọn dẹp và đo có ngân sách (GPL-3.0).";
 "ack.altgallery" = "Bên cung cấp danh mục nguồn mặc định (định dạng AltStore).";
+"ack.borderbeam" = "Hiệu ứng viền sáng cho nút và thẻ (MIT).";
+"ack.siri27" = "Hiệu ứng Siri iOS 27, chế độ Sóng và Chấm lỏng (MIT).";
+"ack.liquidglass" = "Bề mặt kính: kính gốc trên iOS 26, mờ nền trên bản cũ hơn (MIT).";
 "filereplace.title" = "Thay thế tệp tùy ý";
 "filereplace.target_header" = "Đích";
 "filereplace.target_app" = "Ứng dụng";

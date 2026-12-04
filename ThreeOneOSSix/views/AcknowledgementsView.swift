@@ -57,6 +57,21 @@ struct AcknowledgementsView: View {
                 detailKey: "ack.altgallery",
                 url: URL(string: "https://github.com/bebound/AltGallery")!
             ),
+            Credit(
+                name: "BorderBeam / ismnoiet",
+                detailKey: "ack.borderbeam",
+                url: URL(string: "https://github.com/ismnoiet/border-beam-ios")!
+            ),
+            Credit(
+                name: "Siri27SiriAnimation / Will Suo",
+                detailKey: "ack.siri27",
+                url: URL(string: "https://github.com/WillSuo-Github/Siri27SiriAnimation")!
+            ),
+            Credit(
+                name: "LiquidGlassKit / Muhittin Çamdalı",
+                detailKey: "ack.liquidglass",
+                url: URL(string: "https://github.com/muhittincamdali/LiquidGlassKit")!
+            ),
         ]
     }
 
