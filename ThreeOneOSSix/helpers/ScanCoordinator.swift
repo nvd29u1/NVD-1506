@@ -93,6 +93,7 @@ final class ScanCoordinator: ObservableObject {
 struct ScanProgressSheet: View {
     @EnvironmentObject private var scan: ScanCoordinator
     @Environment(\.appLanguage) private var language
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         VStack(spacing: 18) {
@@ -109,12 +110,24 @@ struct ScanProgressSheet: View {
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
 
-            if let fraction = scan.fraction {
-                ProgressView(value: fraction)
-                    .progressViewStyle(.linear)
+            // Sóng Siri (Wave) thay thế hẳn thanh tiến độ tuyến tính cũ:
+            // sóng làm nền của dải tiến độ này, không thêm lớp trang trí
+            // chồng lên. Số lượng + ETA vẫn hiển thị bên dưới trên nền
+            // thường nên luôn đọc được. Giảm chuyển động thì dải tĩnh.
+            if reduceMotion {
+                LinearGradient(
+                    colors: [.indigo, .pink, .orange],
+                    startPoint: .leading,
+                    endPoint: .trailing
+                )
+                .frame(height: 72)
+                .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                .nvdBorderBeam(shape: .rounded(16))
             } else {
-                ProgressView()
-                    .progressViewStyle(.linear)
+                SiriMetalView(mode: .wave)
+                    .frame(height: 72)
+                    .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                    .nvdBorderBeam(shape: .rounded(16))
             }
 
             Text(scan.statusText(language))

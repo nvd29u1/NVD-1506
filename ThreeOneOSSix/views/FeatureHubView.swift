@@ -19,12 +19,6 @@ struct FeatureHubView: View {
         NavigationStack {
             List {
                 Section {
-                    SiriHeaderBanner()
-                        .listRowInsets(EdgeInsets(top: 8, leading: 0, bottom: 8, trailing: 0))
-                        .listRowBackground(Color.clear)
-                }
-
-                Section {
                     LabeledContent(language.text("home.version"), value: appVersion)
                     LabeledContent(
                         language.text("home.backend"),

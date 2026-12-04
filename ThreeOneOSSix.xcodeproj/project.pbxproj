@@ -186,7 +186,6 @@
 		3106B2900000000000000009 /* BorderBeam.metal in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000008; };
 		3106B290000000000000000C /* SiriMetalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000000B; };
 		3106B290000000000000000E /* SiriShaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000000D; };
-		3106B2900000000000000010 /* SiriHeaderBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B290000000000000000F; };
 		3106B2900000000000000013 /* GlassButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000012; };
 		3106B2900000000000000015 /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000014; };
 		3106B2900000000000000017 /* GlassNavigationBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3106B2900000000000000016; };
@@ -408,7 +407,6 @@
 		3106B2900000000000000008 /* BorderBeam.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = BorderBeam.metal; sourceTree = "<group>"; };
 		3106B290000000000000000B /* SiriMetalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriMetalView.swift; sourceTree = "<group>"; };
 		3106B290000000000000000D /* SiriShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = SiriShaders.metal; sourceTree = "<group>"; };
-		3106B290000000000000000F /* SiriHeaderBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriHeaderBanner.swift; sourceTree = "<group>"; };
 		3106B2900000000000000012 /* GlassButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassButton.swift; sourceTree = "<group>"; };
 		3106B2900000000000000014 /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
 		3106B2900000000000000016 /* GlassNavigationBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassNavigationBar.swift; sourceTree = "<group>"; };
@@ -725,7 +723,6 @@
 			children = (
 				3106B290000000000000000B /* SiriMetalView.swift */,
 				3106B290000000000000000D /* SiriShaders.metal */,
-				3106B290000000000000000F /* SiriHeaderBanner.swift */,
 			);
 			path = SiriEffect;
 			sourceTree = "<group>";
@@ -1033,7 +1030,7 @@
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CODE_SIGN_ENTITLEMENTS = "ThreeOneOSSix/ThreeOneOSSix.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 29;
+				CURRENT_PROJECT_VERSION = 30;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
 				FRAMEWORK_SEARCH_PATHS = (
@@ -1073,7 +1070,7 @@
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CODE_SIGN_ENTITLEMENTS = "ThreeOneOSSix/ThreeOneOSSix.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 29;
+				CURRENT_PROJECT_VERSION = 30;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
 				FRAMEWORK_SEARCH_PATHS = (
